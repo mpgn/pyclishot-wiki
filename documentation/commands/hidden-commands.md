@@ -9,27 +9,25 @@ Some commands only prepare what the next one shows: a `git checkout` between the
 
 Here are four commands drawn in two windows, then the same four in one window of another theme:
 
-{% tabs %}
-{% tab title="Two windows" %}
 ```bash
 pyclishot -o git-hidden.png --git-branch --hidden 2,4 \
     -t "before the fix" "git log --oneline -2" "git checkout -q fix/smb-kerberos" \
     -t "after the fix" "git log --oneline -2" "git checkout -q main"
-```
 
-<figure><img src="https://raw.githubusercontent.com/mpgn/pyclishot/main/examples/git/git-hidden.png" alt="Two windows drawn by pyclishot in one picture, titled before the fix and after the fix: git log on the branch main, then git log on the branch fix/smb-kerberos, with no line of git checkout"><figcaption></figcaption></figure>
-{% endtab %}
-
-{% tab title="One window" %}
-```bash
 pyclishot -o git-hidden-solarized-light.png --theme solarized --light --git-branch --hidden 2,4 \
     "git log --oneline -2" "git checkout -q fix/smb-kerberos" \
     "git log --oneline -2" "git checkout -q main"
 ```
 
+{% columns %}
+{% column width="50%" %}
+<figure><img src="https://raw.githubusercontent.com/mpgn/pyclishot/main/examples/git/git-hidden.png" alt="Two windows drawn by pyclishot in one picture, titled before the fix and after the fix: git log on the branch main, then git log on the branch fix/smb-kerberos, with no line of git checkout"><figcaption></figcaption></figure>
+{% endcolumn %}
+
+{% column width="50%" %}
 <figure><img src="https://raw.githubusercontent.com/mpgn/pyclishot/main/examples/git/git-hidden-solarized-light.png" alt="The same two git log commands drawn by pyclishot in one light window of the Solarized theme: the prompt of the first one has the branch main, the prompt of the second one the branch fix/smb-kerberos"><figcaption></figcaption></figure>
-{% endtab %}
-{% endtabs %}
+{% endcolumn %}
+{% endcolumns %}
 
 Each picture draws the two `git log` only. The second command and the fourth one, the two `git checkout`, ran and are not in it: the prompt of the second `git log` has the branch that the first `git checkout` went to. [git-branch.md](../window/git-branch.md "mention") has the picture of these four commands with none of them hidden.
 

@@ -22,7 +22,8 @@
 * [The window of another terminal](window/themes.md)
 * [The colors of your terminal](window/terminal-colors.md)
 * [The git branch in the prompt](window/git-branch.md)
-* [The title bar and the background](window/title-bar.md)
+* [The title bar](window/title-bar.md)
+* [The window alone](window/no-background.md)
 
 ## Reference
 

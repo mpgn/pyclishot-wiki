@@ -1,9 +1,9 @@
 ---
-description: Write a title or your handle in the title bar, leave the bar out, or draw the window alone.
+description: Write a title or your handle in the title bar, or leave the bar out.
 icon: window-maximize
 ---
 
-# The title bar and the background
+# The title bar
 
 ## The title
 
@@ -41,15 +41,3 @@ pyclishot -o git-no-topbar.png --no-topbar "git log --oneline --graph -8"
 <figure><img src="https://raw.githubusercontent.com/mpgn/pyclishot/main/examples/git/git-no-topbar.png" alt="The output of git log drawn by pyclishot in a window that has no title bar"><figcaption></figcaption></figure>
 
 `-t` and `--social` write in the title bar: `pyclishot` refuses them with `--no-topbar`.
-
-## The window alone
-
-`--no-background` draws the window alone, with no gradient and no glow around it:
-
-```bash
-pyclishot -o git-no-background.png --no-background "git log --oneline --graph -8"
-```
-
-<figure><img src="https://raw.githubusercontent.com/mpgn/pyclishot/main/examples/git/git-no-background.png" alt="The output of git log drawn by pyclishot in a window alone, with nothing around it"><figcaption></figcaption></figure>
-
-The picture is as small as the window, and the PNG is transparent around its round corners, and between two windows: a site that does not keep the transparency fills them with a color of its own.
