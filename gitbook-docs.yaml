@@ -1,6 +1,6 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: Pyclishot Docs
+  title: Pyclishot
   structure:
     - type: space
       key: space-2
