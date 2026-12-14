@@ -1,5 +1,5 @@
 ---
-description: Write a title or your handle in the title bar, or leave the bar out.
+description: Write a title in the title bar, or leave the bar out.
 icon: window-maximize
 ---
 
@@ -18,18 +18,6 @@ pyclishot -o docker.png -t "docker - ghcr.io/pennyw0rth/netexec:latest" \
 
 Give `-t` again to open another window under the first one, in the same picture: see [several-windows.md](../commands/several-windows.md "mention").
 
-## Your handle in the title bar
-
-To sign a picture that you post, `--social` writes your handle at the right end of the title bar:
-
-```bash
-pyclishot -o git-social.png --social @mpgn_x64 "git log --oneline --graph -8"
-```
-
-<figure><img src="https://raw.githubusercontent.com/mpgn/pyclishot/main/examples/git/git-social.png" alt="The output of git log drawn by pyclishot, with a handle at the right end of the title bar"><figcaption></figcaption></figure>
-
-The handle is always whole. When it does not fit next to a title that you gave with `-t`, the window gets wider. The title by default, which is the command, is cut shorter.
-
 ## A window with no title bar
 
 For a picture that shows the lines and nothing else, `--no-topbar` leaves out the title bar, with its three dots and its title:
@@ -40,4 +28,4 @@ pyclishot -o git-no-topbar.png --no-topbar "git log --oneline --graph -8"
 
 <figure><img src="https://raw.githubusercontent.com/mpgn/pyclishot/main/examples/git/git-no-topbar.png" alt="The output of git log drawn by pyclishot in a window that has no title bar"><figcaption></figcaption></figure>
 
-`-t` and `--social` write in the title bar: `pyclishot` refuses them with `--no-topbar`.
+`-t` and `--social` write in the title bar: `pyclishot` refuses them with `--no-topbar`. For the handle, see [social-handle.md](social-handle.md "mention").

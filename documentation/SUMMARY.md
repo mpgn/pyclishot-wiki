@@ -23,6 +23,7 @@
 * [The colors of your terminal](window/terminal-colors.md)
 * [The git branch in the prompt](window/git-branch.md)
 * [The title bar](window/title-bar.md)
+* [Your handle in the title bar](window/social-handle.md)
 * [The window alone](window/no-background.md)
 
 ## Reference
