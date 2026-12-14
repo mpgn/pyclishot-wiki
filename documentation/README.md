@@ -1,30 +1,38 @@
 ---
-description: >-
-  Everything you need to build, deploy, and manage your projects on the
-  platform.
-icon: hand-wave
+description: Clean screenshots of real terminal output, in one command.
+icon: terminal
 ---
 
-# Welcome
+# pyclishot
 
-Welcome to the platform. These docs cover everything from your first project to advanced workflows — pick a starting point below or ask the Assistant to jump straight to what you need.
+`pyclishot` runs your command, records what it prints with its colors, and draws it in a terminal window, dark or light: a PNG ready to post, with an SVG next to it. There is no window to resize and nothing to crop, and every picture has the same look.
 
-<button type="button" class="button primary" data-action="ask" data-icon="gitbook-assistant">Ask a question…</button>
+It is made mainly for social posts: the picture that you attach to a post on X, LinkedIn or Mastodon. It fits a README, a blog article or slides as well.
 
-<button type="button" class="button secondary" data-action="ask" data-query="How do I deploy my first project" data-icon="rocket-launch">Deploy your first project</button><button type="button" class="button secondary" data-action="ask" data-query="How do I set up a custom domain" data-icon="globe">Set up a custom domain</button><button type="button" class="button secondary" data-action="ask" data-query="How do I invite my team" data-icon="user-group">Invite your team</button>
+<figure><img src="https://raw.githubusercontent.com/mpgn/pyclishot/main/examples/cover/cover.png" alt="Four terminal windows drawn by pyclishot, one over the other: git grep in the terminal of Ubuntu, a build log with emoji in a light Kali window, pytest in PowerShell and, at the front, git log in the window that pyclishot draws by default"><figcaption><p>Each window is a picture of <code>pyclishot</code>. A <a href="https://github.com/mpgn/pyclishot/blob/main/examples/cover/cover.py">script of the examples</a> puts the four on one canvas.</p></figcaption></figure>
 
-***
+```bash
+pipx install pyclishot
+pyclishot -o git.png "git log --oneline --graph -8"
+```
 
-{% hint style="success" icon="sparkles" %}
-**New: scheduled deploys and team-level audit logs.** Schedule deploys for any future date and review every action taken in your workspace.
+## Why pyclishot
 
-<a href="https://app.gitbook.com/s/3vXP9rHkub2x3jLswSDe/" class="button secondary">See what's new</a>
-{% endhint %}
+* **Simple.** One command runs your program and makes the picture. There is no configuration file, no color scheme to tune and no terminal window to resize.
+* **Light.** One dependency, the [resvg](https://pypi.org/project/resvg-py/) renderer. No browser, no image library and no font to install: about 2,700 lines of Python, in a wheel under 500 kB.
+* **Tested.** More than 600 tests, and a screen emulation that was checked case by case against tmux: the picture shows what a terminal shows, progress bars and cursor moves included.
+* **Reviewed.** The code went through several rounds of adversarial review by Claude Fable 5.2, the Mythos-class model of Anthropic. Each finding was reproduced before it was fixed.
 
 ## Where to start
 
-<table data-card-size="large" data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h4><i class="fa-rocket-launch" style="color:$primary;">:rocket-launch:</i></h4></td><td><h4>Getting started</h4></td><td>Set up your account and ship your first project in minutes.</td><td><a href="getting-started/getting-started.md">getting-started.md</a></td></tr><tr><td><h4><i class="fa-book" style="color:$primary;">:book:</i></h4></td><td><h4>Core concepts</h4></td><td>Understand workspaces, projects, and how permissions work.</td><td><a href="core-concepts/core-concepts.md">core-concepts.md</a></td></tr><tr><td><h4><i class="fa-graduation-cap" style="color:$primary;">:graduation-cap:</i></h4></td><td><h4>Guides</h4></td><td>Walkthroughs for common tasks like custom domains and automations.</td><td><a href="guides/guides.md">guides.md</a></td></tr><tr><td><h4><i class="fa-book-open" style="color:$primary;">:book-open:</i></h4></td><td><h4>Reference</h4></td><td>Detailed configuration options, limits, and terminology.</td><td><a href="reference/reference.md">reference.md</a></td></tr></tbody></table>
+<table data-card-size="large" data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h4><i class="fa-download" style="color:$primary;">:download:</i></h4></td><td><h4>Install</h4></td><td>One command with pipx or uv, and nothing else to install.</td><td><a href="getting-started/install.md">install.md</a></td></tr><tr><td><h4><i class="fa-image" style="color:$primary;">:image:</i></h4></td><td><h4>Your first picture</h4></td><td>Run a command and get its picture, then put several commands in one window.</td><td><a href="getting-started/first-picture.md">first-picture.md</a></td></tr><tr><td><h4><i class="fa-palette" style="color:$primary;">:palette:</i></h4></td><td><h4>The window</h4></td><td>A light window, the window of Kali, PowerShell or Ubuntu, or the colors of your own terminal.</td><td><a href="window/themes.md">themes.md</a></td></tr><tr><td><h4><i class="fa-list" style="color:$primary;">:list:</i></h4></td><td><h4>Options</h4></td><td>Every option in one table, and how a command runs.</td><td><a href="reference/options.md">options.md</a></td></tr></tbody></table>
 
-## Popular tasks
+## What you can draw
 
-<table data-view="cards"><thead><tr><th></th><th data-type="content-ref"></th><th data-type="content-ref"></th><th data-type="content-ref"></th></tr></thead><tbody><tr><td><h4>For builders</h4></td><td><a href="getting-started/quickstart.md">quickstart.md</a></td><td><a href="getting-started/your-first-project.md">your-first-project.md</a></td><td><a href="guides/custom-domains.md">custom-domains.md</a></td></tr><tr><td><h4>For admins</h4></td><td><a href="core-concepts/permissions.md">permissions.md</a></td><td><a href="reference/configuration.md">configuration.md</a></td><td><a href="core-concepts/workspaces-and-projects.md">workspaces-and-projects.md</a></td></tr><tr><td><h4>For developers</h4></td><td><a href="guides/automations.md">automations.md</a></td><td><a href="reference/glossary.md">glossary.md</a></td><td><a href="reference/configuration.md">configuration.md</a></td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th></th><th data-type="content-ref"></th><th data-type="content-ref"></th><th data-type="content-ref"></th></tr></thead><tbody><tr><td><h4>The commands</h4></td><td><a href="commands/commands-from-a-file.md">commands-from-a-file.md</a></td><td><a href="commands/saved-output.md">saved-output.md</a></td><td><a href="commands/hidden-commands.md">hidden-commands.md</a></td></tr><tr><td><h4>The size</h4></td><td><a href="commands/several-windows.md">several-windows.md</a></td><td><a href="commands/smaller-picture.md">smaller-picture.md</a></td><td><a href="commands/long-lines.md">long-lines.md</a></td></tr><tr><td><h4>The look</h4></td><td><a href="window/light-window.md">light-window.md</a></td><td><a href="window/terminal-colors.md">terminal-colors.md</a></td><td><a href="window/git-branch.md">git-branch.md</a></td></tr></tbody></table>
+
+## Links
+
+* The code and the issues: [github.com/mpgn/pyclishot](https://github.com/mpgn/pyclishot)
+* The package: [pypi.org/project/pyclishot](https://pypi.org/project/pyclishot/)
+* The saved outputs and the pictures of these pages: [`examples/`](https://github.com/mpgn/pyclishot/tree/main/examples)
