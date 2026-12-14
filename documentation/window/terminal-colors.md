@@ -15,6 +15,10 @@ pyclishot -o git-colors.png --colors terminal "git log --oneline --graph -8"
 
 <figure><img src="https://raw.githubusercontent.com/mpgn/pyclishot/main/examples/git/git-colors.png" alt="The output of git log drawn by pyclishot with the colors of a terminal: the window, the text and the colors of the Dracula color scheme"><figcaption></figcaption></figure>
 
+{% hint style="info" %}
+`--colors terminal` takes the colors of your terminal, and nothing else. The prompt is not the one of your shell: the picture has the prompt of the theme, a green `❯` by default, without your name, your folder or the icons of your own prompt. To write the git branch there, add `--git-branch`. For the prompt of another shell, give `--theme`.
+{% endhint %}
+
 * The window is still the one of `--theme`, with its title bar, its buttons and its prompt: `--theme kali --colors terminal` draws the window of Kali in your colors.
 * The window is light when the background of your terminal is lighter than its text. `--light` has nothing to choose here: `pyclishot` refuses it with `--colors`.
 * The colors are drawn as your terminal has them, one that is hard to read there too: the picture shows what your terminal shows.
@@ -42,11 +46,23 @@ The file is short, and you can write one by hand. `colors` lists the 16 colors o
 ```
 {% endcode %}
 
+## Check the colors that were taken
+
+To see what your terminal answered, write the colors in a file and read it:
+
+```bash
+pyclishot -o test.png --colors terminal --save-colors mine.json "echo test"
+```
+
+`mine.json` holds the color of the text, the color of the background and the 16 colors that the picture is drawn with. If they are the ones of your color scheme, the option worked.
+
+The picture may look brighter than your terminal. The colors are the same: the picture is drawn at twice the size, so the thin strokes of a letter get the full color, where a screen blends them with the background.
+
 ## When the terminal does not answer
 
 * Some terminals do not tell their colors, and tmux or screen may not pass the question on. `pyclishot` then says so and draws nothing: run it once outside of them with `--save-colors`, then give the file.
 * The terminal has one second to answer. Over a link that is slower than that, `pyclishot` gives up, and the answer that comes too late shows as odd characters at your prompt: give a file of colors there.
-* A terminal may tell the color of its text and of its background, and not all of its 16 colors. The ones of the theme are drawn in place of those that are missing, and `pyclishot` says which.
+* A terminal may tell the color of its text and of its background, and not all of its 16 colors. The ones of the theme are drawn in place of those that are missing, and `pyclishot` says which before the command runs.
 * On Windows, `pyclishot` cannot ask the terminal. `--colors FILE` works there.
 
 ## The names of the files
