@@ -21,14 +21,17 @@ pyclishot -o git-branch.png --git-branch \
 
 `pyclishot` asks git for the branch of the current folder before each command, and writes it where the shell of the theme shows a branch:
 
-| Theme                         | The prompt on the branch `main`                                     |
-| ----------------------------- | ------------------------------------------------------------------- |
-| `mac`, `dracula`, `solarized` | `main ❯`                                                            |
-| `mac-brown`                   | `main $`                                                            |
-| `kali`                        | `┌──(kali㉿kali)-[~]-[main]`, then `└─$` on the next line           |
-| `exegol`                      | `[Dec 10, 2026 - 09:26:28 (CET)] exegol-pentest workspace (main) #` |
-| `powershell`                  | `PS C:\ [main]>`                                                    |
-| `bash`                        | `user@ubuntu:~ (main)$`                                             |
+{% columns %}
+{% column width="50%" %}
+<figure><img src="../.gitbook/assets/git-branch-prompts-dark.png" alt="The prompt of the themes mac, mac-brown, kali, exegol, powershell and bash on the branch main, in dark windows: main ❯, main $, ┌──(kali㉿kali)-[~]-[main], exegol-pentest workspace (main) #, PS C:\ [main]> and user@ubuntu:~ (main)$"><figcaption></figcaption></figure>
+{% endcolumn %}
+
+{% column width="50%" %}
+<figure><img src="../.gitbook/assets/git-branch-prompts-light.png" alt="The same six prompts in light windows, drawn with --light"><figcaption></figcaption></figure>
+{% endcolumn %}
+{% endcolumns %}
+
+From top to bottom: `mac`, `mac-brown`, `kali`, `exegol`, `powershell` and `bash`, in the dark window and with `--light`. `dracula` and `solarized` have the prompt of `mac`.
 
 The prompts of Kali and of Exegol show no branch. For `kali` the place is a choice of `pyclishot`: at the end of the first line, in yellow, between brackets like the ones of the folder, close to what several of those who add a branch to that prompt do. `exegol` writes it as `gentoo` does, the theme of oh-my-zsh that Exegol starts from.
 
