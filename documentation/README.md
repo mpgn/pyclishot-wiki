@@ -5,7 +5,7 @@ icon: terminal
 
 # pyclishot
 
-<figure><img src=".gitbook/assets/logo.png" alt="The logo of pyclishot: an instant photo of a terminal prompt" width="160"><figcaption></figcaption></figure>
+<figure><picture><source srcset=".gitbook/assets/logo-title-dark.png" media="(prefers-color-scheme: dark)"><img src=".gitbook/assets/logo-title-light.png" alt="pyclishot, with its logo: an instant photo of a terminal prompt" width="375"></picture><figcaption></figcaption></figure>
 
 `pyclishot` runs your command, records what it prints with its colors, and draws it in a terminal window, dark or light: a PNG ready to post, with an SVG next to it. There is no window to resize and nothing to crop, and every picture has the same look.
 
