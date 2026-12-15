@@ -20,6 +20,22 @@ uv tool install pyclishot
 ```
 {% endtab %}
 
+{% tab title="uvx" %}
+To try `pyclishot` without installing it, `uvx` fetches it and runs it:
+
+```bash
+uvx pyclishot -o git.png "git log --oneline --graph -8"
+```
+{% endtab %}
+
+{% tab title="pip" %}
+In a virtual environment:
+
+```bash
+pip install pyclishot
+```
+{% endtab %}
+
 {% tab title="poetry" %}
 In a project that Poetry manages, add `pyclishot` to the development dependencies and run it with `poetry run`:
 
@@ -29,6 +45,8 @@ poetry run pyclishot -o git.png "git log --oneline --graph -8"
 ```
 {% endtab %}
 {% endtabs %}
+
+To get the latest release later, run `pipx upgrade pyclishot`, `uv tool upgrade pyclishot` or `pip install --upgrade pyclishot`. The [news](../project/news/README.md) say what each release brought.
 
 There is nothing else to install. `pyclishot` does not use a browser, and its font (DejaVu Sans Mono) ships with the package.
 
