@@ -19,6 +19,15 @@ pipx install pyclishot
 uv tool install pyclishot
 ```
 {% endtab %}
+
+{% tab title="poetry" %}
+In a project that Poetry manages, add `pyclishot` to the development dependencies and run it with `poetry run`:
+
+```bash
+poetry add --group dev pyclishot
+poetry run pyclishot -o git.png "git log --oneline --graph -8"
+```
+{% endtab %}
 {% endtabs %}
 
 There is nothing else to install. `pyclishot` does not use a browser, and its font (DejaVu Sans Mono) ships with the package.
