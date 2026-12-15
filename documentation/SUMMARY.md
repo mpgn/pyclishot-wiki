@@ -36,3 +36,9 @@
 ## Project
 
 * [Development and license](project/development.md)
+
+## News
+
+* [v1.2.0](news/v1.2.0.md)
+* [v1.1.0](news/v1.1.0.md)
+* [v1.0.0](news/v1.0.0.md)
